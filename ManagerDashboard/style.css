@@ -1,0 +1,244 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f8f8f8;
+padding:20px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:25px;
+border:1px solid #d9f0dc;
+}
+
+.dot{
+width:15px;
+height:15px;
+background:#57cc99;
+border-radius:50%;
+margin:auto;
+}
+
+.tagline{
+text-align:center;
+color:#2d9c67;
+font-weight:600;
+margin-top:10px;
+}
+
+h1{
+text-align:center;
+font-size:62px;
+line-height:1.1;
+margin-top:15px;
+}
+
+.subtitle{
+text-align:center;
+max-width:700px;
+margin:20px auto 50px;
+color:#777;
+line-height:1.6;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1.3fr 1fr 1fr;
+grid-template-rows:260px 260px;
+gap:20px;
+}
+
+.card{
+background:#fafafa;
+border-radius:20px;
+padding:20px;
+}
+
+/* GOALS */
+
+.goals{
+grid-row:1/span 2;
+}
+
+.goal-panel{
+background:white;
+padding:20px;
+width:250px;
+margin:auto;
+border-radius:15px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.goal-panel h3{
+margin-bottom:15px;
+}
+
+.goal-item{
+padding:12px 0;
+border-bottom:1px solid #eee;
+font-size:13px;
+}
+
+.goal-content{
+margin-top:30px;
+}
+
+.goal-content h2{
+font-size:42px;
+color:#117864;
+}
+
+.goal-content p{
+margin-top:15px;
+line-height:1.6;
+color:#666;
+}
+
+/* ANALYTICS */
+
+.analytics{
+grid-column:2/span 2;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.analytics-text{
+width:50%;
+}
+
+.analytics-text p{
+margin-top:15px;
+color:#666;
+line-height:1.6;
+}
+
+.result-card{
+width:260px;
+background:white;
+padding:18px;
+border-radius:18px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.result-title{
+font-size:14px;
+color:#888;
+}
+
+.result-card h3{
+font-size:38px;
+margin:10px 0;
+}
+
+.chart-area{
+height:120px;
+}
+
+.chart-area svg{
+width:100%;
+height:100%;
+}
+
+.months{
+display:flex;
+justify-content:space-between;
+font-size:12px;
+color:#999;
+margin-top:10px;
+}
+
+/* GROW */
+
+.grow p{
+margin-top:10px;
+color:#666;
+line-height:1.5;
+}
+
+.employee-card{
+margin-top:20px;
+background:white;
+padding:15px;
+border-radius:12px;
+display:flex;
+align-items:center;
+gap:15px;
+box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.employee-card img{
+width:60px;
+height:60px;
+border-radius:50%;
+}
+
+.employee-info span{
+color:#777;
+font-size:14px;
+}
+
+/* TURNOVER */
+
+.turnover{
+background:#006d77;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.turnover h2{
+text-align:center;
+line-height:1.4;
+}
+
+.circle{
+width:170px;
+height:170px;
+border-radius:50%;
+border:18px solid rgba(255,255,255,.2);
+border-top:18px solid #b7efc5;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:32px;
+font-weight:bold;
+margin-top:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+grid-template-rows:auto;
+}
+
+.analytics{
+flex-direction:column;
+gap:20px;
+}
+
+.analytics-text{
+width:100%;
+}
+
+h1{
+font-size:42px;
+}
+
+.goal-panel{
+width:100%;
+}
+}
